@@ -1,0 +1,8 @@
+{"time": "2026-12-23T15:35:45", "step": "planner", "tool": "model_call", "detail": "gemini-3.5-flash-lite"}
+{"time": "2026-12-23T15:35:48", "step": "researcher", "tool": "web_search", "detail": {"query": "short video marketing strategies for small brands Pakistan", "results": ["https://www.shopify.com/pk/blog/video-marketing", "https://brandflicker.com/tiktok-reels-marketing-pakistan/", "https://csgpakistan.com/short-form-video-strategy-for-brands-in-pakistan/"]}}
+{"time": "2026-12-23T15:35:53", "step": "researcher", "tool": "search_error", "detail": "No results found."}
+{"time": "2026-12-23T15:35:56", "step": "researcher", "tool": "web_search", "detail": {"query": "TikTok marketing trends for local brands Pakistan 2024", "results": ["https://www.battenhall.com/blog/five-tiktok-trends-taking-brands-by-storm-in-2024", "https://ads.tiktok.com/business/library/TikTok_WhatsNext_2024TrendReport.pdf", "https://newsroom.tiktok.com/whats-next-2024-in-action?lang=en"]}}
+{"time": "2026-12-23T15:35:58", "step": "writer", "tool": "model_call", "detail": "gemini-3.5-flash-lite"}
+{"time": "2026-12-23T15:35:58", "step": "demo", "tool": "planted_claim", "detail": "Studies show 93% of shoppers only buy from brands that post daily."}
+{"time": "2026-12-23T15:35:58", "step": "reviewer", "tool": "citation_check", "detail": {"flagged": 1}}
+{"time": "2026-12-23T15:35:59", "step": "reviewer", "tool": "model_call", "detail": "gemini-3.5-flash-lite"}
